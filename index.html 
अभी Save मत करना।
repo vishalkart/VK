@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VishalKart</title>
+<style>
+body{font-family:Arial;margin:0;background:#f2f4f8}
+header{background:#0866ff;color:white;padding:22px;text-align:center}
+.search{padding:15px}
+input{width:90%;padding:13px;border-radius:8px;border:1px solid #ccc}
+h2{text-align:center}
+.products{display:flex;flex-wrap:wrap;justify-content:center;gap:15px}
+.item{background:white;padding:25px;border-radius:12px;width:120px;text-align:center}
+button{background:#0866ff;color:white;padding:10px;border:0;border-radius:6px}
+</style>
+</head>
+<body>
+<header>
+<h1>VishalKart</h1>
+<p>Sab Kuch Ek Jagah</p>
+</header>
+<div class="search">
+<input placeholder="Search products...">
+</div>
+<h2>Our Products</h2>
+<div class="products">
+<div class="item">📱<p>Mobiles</p><button>Shop Now</button></div>
+<div class="item">👕<p>Fashion</p><button>Shop Now</button></div>
+<div class="item">💻<p>Electronics</p><button>Shop Now</button></div>
+<div class="item">🏠<p>Home</p><button>Shop Now</button></div>
+</div>
+</body>
+</html>
